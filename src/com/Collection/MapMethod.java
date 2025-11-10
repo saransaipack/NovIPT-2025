@@ -66,8 +66,8 @@ public class MapMethod {
 		System.out.println(map.entrySet());
 		System.out.println(mapData.entrySet());
 		System.out.println(mapData2.entrySet());
-		
-		
+		System.out.println(mapData2.entrySet());
+		System.out.println(mapData2.entrySet());
 		
 		
 	}
